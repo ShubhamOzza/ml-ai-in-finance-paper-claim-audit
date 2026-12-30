@@ -1,0 +1,4 @@
+_archive_old_version/
+LinkedIn_*
+__pycache__/
+.pytest_cache/

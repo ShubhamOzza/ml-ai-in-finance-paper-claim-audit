@@ -1,0 +1,9 @@
+{
+ "_source": "Numbers from the sources the audit found, with where each comes from.",
+ "statista": {"fin_ai_spend_2023_bn": 35, "fin_ai_spend_2024_bn": 45, "where": "Statista, Artificial intelligence (AI) in finance: statistics & facts"},
+ "techmahindra": {"ai_share_it_budget_pct": 8.5, "where": "Tech Mahindra, The AI-Driven Bank of Tomorrow"},
+ "mckinsey": {"mature_pct": 1, "employee_use_multiple": 3, "where": "Mayer, Yee, Chui and Roberts (2025), Superagency in the workplace"},
+ "karbon": {"n": 595, "competitive_advantage_pct": 66, "attract_talent_pct": 46, "not_worried_pct": 58, "bookkeeping_pct": 59, "where": "Karbon (2024), The State of AI in Accounting Report"},
+ "unesco": {"year": 2021},
+ "gensler_bailey": {"year": 2020}
+}

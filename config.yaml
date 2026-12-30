@@ -1,0 +1,18 @@
+# Scope of the claim audit and the meaning of each verdict.
+paper:
+  title: "The Algorithmic Ledger: A Comprehensive Analysis of the Artificial Intelligence Reformation in Global Finance (2024-2025)"
+  course: Fundamentals of Machine Learning, UT Dallas, Fall 2025 (Paper Project, 10% of the grade)
+  submitted: 2025-12-01
+  status: recorded after submission
+claims_file: paper/claims.csv
+scope: >
+  Every claim in the paper that names a number, an organisation's practice, a study or a framework. General statements
+  with no checkable content (for example "AI is changing finance") are left out.
+verdicts:
+  verified: a primary or named source says what the paper says
+  partly: the source supports part of the claim; the rest is missing or stretched
+  misattributed: the number is real but belongs to a different group, year or measure
+  wrong: the best source found says something different
+  not found: no source I could find says it
+verdict_order: [verified, partly, misattributed, wrong, not found]
+supported: [verified]
