@@ -1,0 +1,261 @@
+{
+ "n_claims": 20,
+ "by_verdict": {
+  "verified": 6,
+  "partly": 3,
+  "misattributed": 2,
+  "wrong": 2,
+  "not found": 7
+ },
+ "n_supported": 6,
+ "share_supported": 0.3,
+ "n_not_supported": 14,
+ "google": {
+  "n": 7,
+  "verified": 0,
+  "not_found": 4
+ },
+ "tables": {
+  "audit": {
+   "columns": [
+    "Claim",
+    "Section",
+    "What the paper said",
+    "Verdict",
+    "What the source says"
+   ],
+   "rows": [
+    {
+     "Claim": "c01",
+     "Section": "1.1",
+     "What the paper said": "Financial institutions direct over $35 billion a year to AI and this is over 35% of IT budgets at major banks",
+     "Verdict": "wrong",
+     "What the source says": "Statista puts financial-sector AI spending at about $35 billion in 2023 and $45 billion in 2024. Tech Mahindra puts AI at 8.5% of bank IT budgets. I found no source for the 35% share."
+    },
+    {
+     "Claim": "c02",
+     "Section": "1.2",
+     "What the paper said": "Early reviews such as Ozili (2024) focused on automation replacing manual labour and job losses",
+     "Verdict": "not found",
+     "What the source says": "The chapter exists and is a broad overview of AI in finance and its risks. I could not confirm that job displacement is its focus."
+    },
+    {
+     "Claim": "c03",
+     "Section": "1.2",
+     "What the paper said": "Bibliometric analyses project a 2025 pivot in AI-finance research toward 'determinants' and 'management'",
+     "Verdict": "not found",
+     "What the source says": "I found no bibliometric study that says this."
+    },
+    {
+     "Claim": "c04",
+     "Section": "2",
+     "What the paper said": "Google moved its finance operations from standard ERP to a custom AI-driven ecosystem",
+     "Verdict": "wrong",
+     "What the source says": "Google's own account says its finance team built on SAP S/4HANA Cloud for central finance, an ERP, with Google Cloud services added around it."
+    },
+    {
+     "Claim": "c05",
+     "Section": "2.1",
+     "What the paper said": "Google's finance teams use Vertex AI to predict revenue and plan budgets including YouTube ad revenue forecasts",
+     "Verdict": "not found",
+     "What the source says": "Google's account does not mention Vertex AI or YouTube revenue forecasting."
+    },
+    {
+     "Claim": "c06",
+     "Section": "2.2",
+     "What the paper said": "Google's finance team uses BigQuery to analyse spending and customer behaviour",
+     "Verdict": "partly",
+     "What the source says": "BigQuery is used for self-service dashboards and for supply chain spend, invoice and expense analysis. BigQuery ML and customer-behaviour analysis are not mentioned."
+    },
+    {
+     "Claim": "c07",
+     "Section": "2.3",
+     "What the paper said": "Google uses TensorFlow models to monitor internal transactions for fraud in internal audit",
+     "Verdict": "partly",
+     "What the source says": "The account names TensorFlow for reducing manual effort and optimising spend in the supply chain, and analysis of anomalous operating-expense variance at period close. It does not describe fraud detection or internal audit. TFX is not mentioned."
+    },
+    {
+     "Claim": "c08",
+     "Section": "2.4",
+     "What the paper said": "Google's finance executives use AI-driven Looker dashboards",
+     "Verdict": "not found",
+     "What the source says": "Looker is not mentioned."
+    },
+    {
+     "Claim": "c09",
+     "Section": "3.3",
+     "What the paper said": "Google's AI systems interpret tax rules and prepare filings in line with OECD BEPS",
+     "Verdict": "not found",
+     "What the source says": "Tax appears only as one of the back-office functions moved to the new platform."
+    },
+    {
+     "Claim": "c10",
+     "Section": "4.2",
+     "What the paper said": "Management accountants still use mostly descriptive analytics and little prescriptive analytics",
+     "Verdict": "verified",
+     "What the source says": "Both studies find work concentrated in descriptive analysis."
+    },
+    {
+     "Claim": "c11",
+     "Section": "5.1",
+     "What the paper said": "McKinsey's 2025 research describes AI as giving employees 'superagency'",
+     "Verdict": "verified",
+     "What the source says": "as the paper says"
+    },
+    {
+     "Claim": "c12",
+     "Section": "5.1",
+     "What the paper said": "One accountant with AI agents can now do the work of a former ten-person team",
+     "Verdict": "not found",
+     "What the source says": "My own overstatement. No source I found makes this comparison."
+    },
+    {
+     "Claim": "c13",
+     "Section": "5.2",
+     "What the paper said": "Only 1% of leaders call their organisations mature in AI and leaders are not steering fast enough",
+     "Verdict": "verified",
+     "What the source says": "The report also finds employees three times more likely to use gen AI than their leaders expect."
+    },
+    {
+     "Claim": "c14",
+     "Section": "5.2",
+     "What the paper said": "Partners and directors see AI as a competitive advantage (66%) and as a way to attract talent (46%)",
+     "Verdict": "misattributed",
+     "What the source says": "Both figures are for all 595 respondents, not for partners and directors. The report says only that owners, partners and directors are more likely to embrace AI."
+    },
+    {
+     "Claim": "c15",
+     "Section": "5.2",
+     "What the paper said": "58% of individual contributors are not worried about being replaced",
+     "Verdict": "misattributed",
+     "What the source says": "58% is for all respondents, not for individual contributors."
+    },
+    {
+     "Claim": "c16",
+     "Section": "5.3",
+     "What the paper said": "59% expect bookkeeping to be the function most disrupted by AI",
+     "Verdict": "verified",
+     "What the source says": "as the paper says"
+    },
+    {
+     "Claim": "c17",
+     "Section": "6.1",
+     "What the paper said": "Google uses SHAP and LIME to explain why its finance models flag transactions",
+     "Verdict": "not found",
+     "What the source says": "Not in Google's account."
+    },
+    {
+     "Claim": "c18",
+     "Section": "6.3",
+     "What the paper said": "If many institutions rely on the same few models they may react to signals in the same way and raise systemic risk",
+     "Verdict": "verified",
+     "What the source says": "They argue that models built on the same data produce correlated predictions that cause crowding and herding. The paper named GPT-4 and Gemini; Gensler and Bailey wrote before either existed."
+    },
+    {
+     "Claim": "c19",
+     "Section": "6.3",
+     "What the paper said": "The UNESCO Recommendation on the Ethics of AI makes human oversight a principle",
+     "Verdict": "verified",
+     "What the source says": "'Human oversight and determination' is one of its principles; adopted November 2021."
+    },
+    {
+     "Claim": "c20",
+     "Section": "7.3",
+     "What the paper said": "LLMs can generate and evaluate strategic options at a level comparable to human experts",
+     "Verdict": "partly",
+     "What the source says": "Csaszar et al. find LLMs roughly at the level of entrepreneurs and investors on startup strategies; Doshi et al. find single LLM judgments inconsistent and only aggregated ones close to experts. Neither tests M&A or market entry."
+    }
+   ]
+  },
+  "summary": {
+   "columns": [
+    "Verdict",
+    "Meaning",
+    "Claims"
+   ],
+   "rows": [
+    {
+     "Verdict": "verified",
+     "Meaning": "a primary or named source says what the paper says",
+     "Claims": "6"
+    },
+    {
+     "Verdict": "partly",
+     "Meaning": "the source supports part of the claim; the rest is missing or stretched",
+     "Claims": "3"
+    },
+    {
+     "Verdict": "misattributed",
+     "Meaning": "the number is real but belongs to a different group, year or measure",
+     "Claims": "2"
+    },
+    {
+     "Verdict": "wrong",
+     "Meaning": "the best source found says something different",
+     "Claims": "2"
+    },
+    {
+     "Verdict": "not found",
+     "Meaning": "no source I could find says it",
+     "Claims": "7"
+    }
+   ]
+  },
+  "references": {
+   "columns": [
+    "Source",
+    "Link"
+   ],
+   "rows": [
+    {
+     "Source": "Csaszar, Ketkar and Kim (2024), Strategy Science; Doshi, Bell, Mirzayev and Vanneste (2025), Strategic Management Journal",
+     "Link": "https://arxiv.org/abs/2408.08811"
+    },
+    {
+     "Source": "Gensler and Bailey (2020), Deep Learning and Financial Stability, SSRN",
+     "Link": "https://papers.ssrn.com/abstract=3723132"
+    },
+    {
+     "Source": "Google Cloud (2022)",
+     "Link": "https://services.google.com/fh/files/misc/future_of_finance_with_sap_on_google_cloud.pdf"
+    },
+    {
+     "Source": "Google Cloud (2022), The Future of Finance: Google's finance transformation with SAP on Google Cloud",
+     "Link": "https://services.google.com/fh/files/misc/future_of_finance_with_sap_on_google_cloud.pdf"
+    },
+    {
+     "Source": "Karbon (2024)",
+     "Link": "https://karbonhq.com/resources/ebooks/state-of-ai-accounting-report-2024/"
+    },
+    {
+     "Source": "Karbon (2024), The State of AI in Accounting Report, 595 respondents",
+     "Link": "https://karbonhq.com/resources/ebooks/state-of-ai-accounting-report-2024/"
+    },
+    {
+     "Source": "Mayer et al. (2025)",
+     "Link": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work"
+    },
+    {
+     "Source": "Mayer, Yee, Chui and Roberts (2025), Superagency in the workplace, McKinsey",
+     "Link": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work"
+    },
+    {
+     "Source": "Ozili (2024), chapter in Generative Artificial Intelligence in Finance (Scrivener)",
+     "Link": "https://mpra.ub.uni-muenchen.de/125036/"
+    },
+    {
+     "Source": "Spraakman, Sanchez-Rodriguez and Tuck-Riggs (2021), Qualitative Research in Accounting & Management; Kirsten, CIMA and AICPA study",
+     "Link": "https://doi.org/10.1108/QRAM-11-2019-0122"
+    },
+    {
+     "Source": "Statista, AI in finance statistics; Tech Mahindra, The AI-Driven Bank of Tomorrow",
+     "Link": "https://www.statista.com/topics/7083/artificial-intelligence-AI-in-finance"
+    },
+    {
+     "Source": "UNESCO (2021), Recommendation on the Ethics of Artificial Intelligence",
+     "Link": "https://en.unesco.org/artificial-intelligence/ethics"
+    }
+   ]
+  }
+ }
+}
