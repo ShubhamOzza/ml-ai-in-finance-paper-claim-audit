@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much of my AI-in-finance paper holds up against its sources?</title>
+<meta name="description" content="My Fundamentals of Machine Learning paper project on AI in finance, checked claim by claim against its sources a year later.">
+<!-- Generated from docs/index.template.html by tools/render.py. Every number comes from reports/results.json. -->
+<style>
+  :root { --ink: #191919; --ink2: #666666; --accent: #1d5fb0; --deep: #0f2f57; --card: #f3f6fa; --line: #dde3ea; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e8ecf0; --ink2: #a8b2bd; --accent: #7fb2ee; --card: #18212b; --line: #2a3644; --bg: #0f151c; }
+    figure img { background: #fff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  h1, h2, h3 { font-family: Cambria, Georgia, serif; line-height: 1.2; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header.hero { background: #0f2f57; color: #fff; padding: 64px 0 48px; }
+  .hero h1 { font-size: clamp(32px, 5vw, 50px); margin: 0 0 12px; }
+  .hero p.lead { font-size: 20px; color: #e3ecf7; max-width: 780px; margin: 0 0 26px; }
+  .hero .meta { color: #a9c4e6; font-size: 15px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 24px; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 15px; }
+  .btn.primary { background: #f47230; color: #191919; }
+  .btn.ghost { border: 1.5px solid #a9c4e6; color: #fff; }
+  nav.toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav.toc .wrap { display: flex; gap: 22px; overflow-x: auto; padding: 12px 24px; font-size: 15px; white-space: nowrap; }
+  nav.toc a { text-decoration: none; color: var(--ink2); }
+  section { padding: 48px 0 8px; }
+  section h2 { font-size: 30px; margin: 0 0 8px; }
+  p.sub { color: var(--ink2); max-width: 800px; margin-top: 0; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin: 24px 0; }
+  .stat { background: var(--card); border-radius: 12px; padding: 20px; }
+  .stat .n { font-family: Cambria, Georgia, serif; font-size: 40px; font-weight: 700; color: var(--accent); line-height: 1.1; }
+  .stat .l { font-weight: 700; }
+  .stat .s { color: var(--ink2); font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+  th { text-align: left; background: #0f2f57; color: #fff; padding: 9px 11px; font-weight: 600; }
+  td { padding: 9px 11px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .scroll { overflow-x: auto; }
+  figure { margin: 24px 0; }
+  figure img { width: 100%; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  figcaption { color: var(--ink2); font-size: 14px; margin-top: 8px; }
+  .note { background: var(--card); border-left: 4px solid #f47230; border-radius: 8px; padding: 16px 20px; margin: 24px 0; }
+  code { font-size: 15px; }
+  footer { margin-top: 56px; padding: 28px 0 44px; border-top: 1px solid var(--line); color: var(--ink2); font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>How much of my AI-in-finance paper holds up against its sources?</h1>
+    <p class="lead">My literature review on AI in corporate finance and banking had footnote numbers but no reference
+      list. A year later I traced each of its {{results.n_claims}} checkable claims to a source.</p>
+    <div class="btns">
+      <a class="btn primary" href="#result">See the result</a>
+      <a class="btn ghost" href="https://github.com/ShubhamOzza/ml-ai-in-finance-paper-claim-audit">Audit on GitHub</a>
+    </div>
+    <p class="meta">Fundamentals of Machine Learning, UT Dallas MS FinTech, Fall 2025. Checked after submission.</p>
+  </div>
+</header>
+<nav class="toc"><div class="wrap"><a href="#result">Result</a><a href="#claims">Every claim</a><a href="#sources">Sources</a></div></nav>
+<main class="wrap">
+<section id="result">
+  <h2>Result</h2>
+  <div class="stats">
+    <div class="stat"><div class="n">{{results.n_supported}} / {{results.n_claims}}</div><div class="l">claims supported as written</div><div class="s">{{results.share_supported:.0%}} of the checkable claims</div></div>
+    <div class="stat"><div class="n">{{results.google.verified}} / {{results.google.n}}</div><div class="l">Google case-study claims that hold</div><div class="s">{{results.google.not_found}} describe tools or uses Google's account never mentions</div></div>
+    <div class="stat"><div class="n">{{results.n_not_supported}}</div><div class="l">claims not supported as written</div><div class="s">partly supported, misattributed, contradicted or with no source found</div></div>
+  </div>
+  <div class="scroll">{{htmltable:summary}}</div>
+</section>
+<section id="claims"><h2>Every claim</h2><div class="scroll">{{htmltable:audit}}</div></section>
+<section id="sources"><h2>Sources</h2><div class="scroll">{{htmltable:references}}</div></section>
+</main>
+<footer><div class="wrap">Shubham Oza. Every number on this page is rendered from reports/results.json.</div></footer>
+</body>
+</html>

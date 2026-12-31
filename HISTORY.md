@@ -16,3 +16,8 @@ What I found, in the order I found it:
 - The McKinsey superagency figures, the descriptive-analytics finding for management accountants, Gensler and Bailey's herding argument and the UNESCO principle all check out.
 
 `tools/audit.py` turns the CSV into `reports/results.json`, and `tools/render.py` writes the README from it.
+
+## Project page and card (commit 3)
+
+Added `docs/index.template.html`, rendered to `docs/index.html` by `tools/render.py`, and `tools/make_card.py` for the
+portfolio card. Both read every number from `reports/results.json`.
